@@ -1,7 +1,14 @@
-# ตำนานแคนแดนอีสาน v2.6
+# ตำนานแคนแดนอีสาน v2.7
 
-- Android (64 บิต): IsanKhaen_v26_64bit.apk
-- Windows: IsanKhaen_v26_Windows.7z (แตกไฟล์แล้วเปิด IsanKhaen.exe)
-- โปรเจกต์ Godot 4.8: IsanKhaen_v26_project.zip
+- Android (64 บิต): IsanKhaen_v27_64bit.apk
+- Windows: IsanKhaen_v27_Windows.7z (แตกไฟล์แล้วเปิด IsanKhaen.exe)
+- โปรเจกต์ Godot 4.8: IsanKhaen_v27_project.zip
 
 เสียงพากย์สร้างด้วย ElevenLabs (elevenlabs.io)
+
+## ใหม่ใน v2.7: ท่าไม้ตายแยกตาม 5 วิชา (คัทซีน)
+- แคนมนต์: เสียงเพลงปัดเป่าวิชาอาคม
+- บั้งไฟ: ระบำบั้งไฟพญาแถน
+- ครกสาก: จังหวะตำแหลกสามช่า
+- พิณสายฟ้า: หมอลำช็อตไฟฟ้า
+- คาถาอาคม: มนต์ย้อนศรขับไล่
