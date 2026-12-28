@@ -1,8 +1,8 @@
-# ตำนานแคนแดนอีสาน v2.7
+# ตำนานแคนแดนอีสาน v2.8
 
-- Android (64 บิต): IsanKhaen_v27_64bit.apk
-- Windows: IsanKhaen_v27_Windows.7z (แตกไฟล์แล้วเปิด IsanKhaen.exe)
-- โปรเจกต์ Godot 4.8: IsanKhaen_v27_project.zip
+- Android (64 บิต): IsanKhaen_v28_64bit.apk
+- Windows: IsanKhaen_v28_Windows.7z (แตกไฟล์แล้วเปิด IsanKhaen.exe)
+- โปรเจกต์ Godot 4.8: IsanKhaen_v28_project.zip
 
 เสียงพากย์สร้างด้วย ElevenLabs (elevenlabs.io)
 
@@ -12,3 +12,6 @@
 - ครกสาก: จังหวะตำแหลกสามช่า
 - พิณสายฟ้า: หมอลำช็อตไฟฟ้า
 - คาถาอาคม: มนต์ย้อนศรขับไล่
+
+## ใหม่ใน v2.8: ของดรอปบอส (ได้ 100%) และช่องสวมใส่
+ดวงไฟผีโพง · หินคางคกคำรณ · หน้ากากจำแลงจิ๋ว · เกล็ดโขงต้องมนต์ · ตำราเงาหมอผี
