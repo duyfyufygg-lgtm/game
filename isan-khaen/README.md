@@ -2,7 +2,6 @@
 
 - Android (64 บิต): IsanKhaen_v210_64bit.apk
 - Windows: IsanKhaen_v210_Windows.7z (แตกไฟล์แล้วเปิด IsanKhaen.exe)
-- โปรเจกต์ Godot 4.8: IsanKhaen_v210_project.zip
 
 เสียงพากย์สร้างด้วย ElevenLabs (elevenlabs.io)
 
